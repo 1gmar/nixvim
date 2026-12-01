@@ -10,8 +10,8 @@ let
   lsp_server = pkgs.fetchFromGitHub {
     owner = "jamesnvc";
     repo = "lsp_server";
-    rev = "d5f30d69c151494c24feef6bff06e60a4f919fc7";
-    hash = "sha256-5oe0JmhPhsOFirTGXa8jOBgbBWvgTDvTtUeI8uDzeX8=";
+    rev = "e69089fcf2dbc13ebf3695729abf14abcd7c4be5";
+    hash = "sha256-mQedZaEDV45PwvHKjxuFMn6fWPRKaYtIbgFT0g8+Cm4=";
   };
 in
 {
