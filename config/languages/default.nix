@@ -10,7 +10,9 @@
     ./none-ls.nix
     ./nushell.nix
     ./prolog.nix
+    ./rust.nix
     ./treesitter.nix
+    ./toml.nix
   ];
   options.languages = {
     enable = lib.mkEnableOption "enable languages module";
@@ -26,5 +28,7 @@
     nix.enable = lib.mkDefault true;
     nushell.enable = lib.mkDefault false;
     prolog.enable = lib.mkDefault false;
+    rust.enable = lib.mkDefault false;
+    toml.enable = lib.mkDefault true;
   };
 }

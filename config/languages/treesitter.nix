@@ -53,7 +53,6 @@ in
         markdown
         markdown_inline
         properties
-        toml
         vim
         vimdoc
         xml
